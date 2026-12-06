@@ -103,6 +103,8 @@ flowchart TB
 
 The API project owns startup and endpoints for the single module. All five projects sit directly under the service folder.
 
+For calls between independently deployed services, see [Communication between microservices](service-communication.md).
+
 ## Choices by layer
 
 | Level | Options |
