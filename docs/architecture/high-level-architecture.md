@@ -26,7 +26,7 @@ flowchart TB
 
     subgraph Microservices["Microservices<br/>Independent deployments"]
         BFF["BFF"] --> Gateway["Shared gateway<br/>(optional)"]
-        Gateway --> ServiceA["Service A"] & ServiceB["Service B"]
+        Gateway --> ServiceA["Microservice A"] & ServiceB["Microservice B"]
     end
 ```
 
