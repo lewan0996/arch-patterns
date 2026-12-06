@@ -118,8 +118,13 @@ public class Reservation : Entity, IAggregateRoot
 {
     private readonly List<ReservedSeat> seats;
 
+    public Reservation(Guid id, string reference)
+        : this(id, reference, customerAccount: null)
+    {
+    }
+
     public Reservation(
-        Guid id, string reference, CustomerAccount? customerAccount = null)
+        Guid id, string reference, CustomerAccount? customerAccount)
         : base(id)
     {
         if (string.IsNullOrWhiteSpace(reference))
